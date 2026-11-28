@@ -33,7 +33,7 @@ jobs:
     needs: [build]
     runs-on: ubuntu-latest
 
-      steps:
+    steps:
       - name: '**PLACEHOLDER** Deploy to Kubernetes'
         run: echo Placeholder for Deployment
 
